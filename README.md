@@ -1,4 +1,4 @@
-SUBMISSION PACK: 36. Shravani Mukkarigaris-24073262
+Shravani Mukkarigaris-24073262
 ============================================================
 
 STILL TO DO BEFORE SUBMITTING
