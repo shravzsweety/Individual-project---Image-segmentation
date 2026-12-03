@@ -1,0 +1,21 @@
+Prompts used for the Gemini test images, one per image.
+
+01.png: Single black-and-white documentary photograph on high-contrast monochrome film of a quiet railway station forecourt: a traveller seated on a wooden waiting chair, a classic saloon car parked by the kerb, a commuter walking past, and a large round station clock mounted on the brick wall, with no text, captions, panels, borders, or watermarks.
+02.png: Single realistic colour photograph of a foggy grey concrete multi-storey car park where a matte slate-grey hatchback car blends closely into the wet grey floor and grey pillar behind it, a driver standing beside a grey metal folding chair, and a plain silver round wall clock mounted on the concrete column, with no text, captions, panels, borders, or watermarks.
+03.png: Single realistic colour photograph lit entirely by deep orange-amber sodium street lamps at night: a pedestrian crossing near a dark parked coupe car, a cafe waiter carrying a wooden dining chair outside a shuttered shop, and an illuminated round clock hanging from an iron bracket, with no text, captions, panels, borders, or watermarks.
+04.png: Single realistic colour photograph inside a dimly lit red photographic darkroom lit only by crimson safelights: a photographer standing near a swivel office chair, a round darkroom timer clock on the shelf, and a vintage convertible car visible through an open garage doorway behind, with no text, captions, panels, borders, or watermarks.
+05.png: Single realistic sunlit midday colour photograph of a colourful coastal promenade: a bright red sports car parked along the sea wall, two pedestrians in summer clothes walking past, a row of turquoise wooden chairs outside a kiosk, and a brass-rimmed round clock mounted on a pavilion post, with no text, captions, panels, borders, or watermarks.
+06.png: Single realistic colour photograph of a suburban driveway where a wicker armchair is balanced upside down on the roof rack of a parked silver estate car while a homeowner stands beside the open boot holding a round wall clock sideways, with no text, captions, panels, borders, or watermarks.
+07.png: Single detailed graphite pencil sketch on cream sketchbook paper, purely grey tones with cross-hatching, showing a person reading while perched on a tall wooden chair next to a compact hatchback car, with a pendulum wall clock drawn on the background wall, with no text, captions, panels, borders, or watermarks.
+08.png: Single bright cel-shaded cartoon illustration with bold ink outlines and flat saturated colours: a smiling cyclist standing next to a yellow compact car, a tilted blue wooden chair perched on top of a garden hedge, and an oversized round clock resting against the kerb, with no text, captions, panels, borders, or watermarks.
+09.png: Single impressionist gouache painting with rich brushwork of a rainy evening boulevard: umbrellas and pedestrians along the pavement, café chairs stacked under an awning, a cobalt blue saloon car turning the corner, and a glowing circular clock set into a stone tower, with no text, captions, panels, borders, or watermarks.
+10.png: Single abstract geometric collage painting made of bold colour blocks and overlapping shapes where a seated person on a tilted chair, a small car seen from above, and a circular clock face remain clearly recognisable, with no text, captions, panels, borders, or watermarks.
+
+What the images show where they differ from the prompt:
+Image 01: Wooden bench instead of single chair and station signs/number plate text appear.
+Image 03: Waiter stands on pavement beside zebra crossing with distant pedestrians rather than a close pedestrian on the crossing.
+Image 04: Faint handwritten labels appear on chemical bottles.
+Image 05: Kiosk sign carries CAFE MARINA text.
+Image 06: Clock held upright rather than sideways.
+Image 07: Thin sketchbook page edges visible at frame border.
+Image 09: Cafe chairs are unstacked, awning carries LES DEUX MAGOTS text, and a thin white border appears.
